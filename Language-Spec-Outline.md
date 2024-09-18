@@ -1,5 +1,8 @@
 # Language Spec Outline
 
+This document is an outline for the HLSL language specification being written [over here](https://github.com/microsoft/hlsl-specs/tree/main/specs/language). This page only exists to facilitate organizing the effort to write the spec and help people contributing to the spec have a full idea of the scope and organization. The spec itself is built after each change and the latest built artifacts can be found on the GitHub.IO page in [HTML](https://microsoft.github.io/hlsl-specs/specs/hlsl.html) and
+[PDF](https://microsoft.github.io/hlsl-specs/specs/hlsl.pdf).
+
 ## Introduction - In Progress
 
 The introduction describes the scope of the document and provides background
